@@ -1,0 +1,1 @@
+This document covers the self-learning activity on Agile vs DevOps, JIRA vs Asana, user stories and acceptance criteria, requirement elicitation techniques, requirement traceability matrix (RTM), and requirement management tools
